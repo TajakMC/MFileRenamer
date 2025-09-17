@@ -1,0 +1,13 @@
+#:kivy 2.1.0
+<CustomFileChooser@FileChooserListView>:
+    canvas.before:
+        Color:
+            rgba: 1, 1, 1, 1
+        Rectangle:
+            pos: self.pos
+            size: self.size
+    viewclass: 'FileLabel'
+
+<FileLabel@Label>:
+    color: (0,0,1,1) if self.text in root.selection_names else (0,0,0,1)
+    font_name: app.root.FONT_PATH if hasattr(app.root, 'FONT_PATH') else 'Roboto'

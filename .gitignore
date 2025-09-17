@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Kivy/Buildozer packaging
+.buildozer/
+bin/
+dist/
+build/
+*.apk
+*.aab
+*.spec
+
+# Virtual environment
+.venv/
+venv/
+env/
